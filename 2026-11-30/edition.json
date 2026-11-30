@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-11-30",
+  "built_at": "2026-11-30T07:05:02-08:00",
+  "headline": "Luka Saves Lakers at 16-4 While Clippers Drop 7th Straight at the Buzzer",
+  "teams_activity": {
+    "lakers": 52,
+    "clippers": 33,
+    "rams": 34,
+    "chargers": 28,
+    "usc": 38,
+    "ucla": 52
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 266.59
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 38.74
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2127182064562880907",
+    "https://x.com/Lakers/status/2127185154896756831",
+    "https://x.com/Lakers/status/2127188417838813566",
+    "https://x.com/Lakers/status/2127197025045458998",
+    "https://x.com/Lakers/status/2127200261995425947",
+    "https://x.com/Lakers/status/2127181196987949507",
+    "https://x.com/UCLAFootball/status/2126896247470797184",
+    "https://x.com/ShotgunSpr/status/2126893259167256639",
+    "https://x.com/Lakers/status/2127164778389127433",
+    "https://x.com/mcten/status/2127181884295938346",
+    "https://x.com/LakersReporter/status/2127203224872698110",
+    "https://x.com/RamsNFL/status/2127207354177581512",
+    "https://x.com/chargers/status/2127192990775198065",
+    "https://x.com/StuJRams/status/2127202697824886867",
+    "https://x.com/RamsNFL/status/2127206110750969966",
+    "https://x.com/RamsNFL/status/2127208714038046983",
+    "https://x.com/RamsNFL/status/2127182333904076835",
+    "https://x.com/LAClippers/status/2127243184271220823",
+    "https://x.com/joeylinn_/status/2127251650498953475",
+    "https://x.com/jovanbuha/status/2127206528616960319",
+    "https://x.com/jovanbuha/status/2127181916038435088",
+    "https://x.com/LakersReporter/status/2127180545801236731",
+    "https://x.com/StuJRams/status/2127207472914210943",
+    "https://x.com/RamsNFL/status/2127181462466421037",
+    "https://x.com/UCLAWBB/status/2127188884132094333"
+  ]
+}

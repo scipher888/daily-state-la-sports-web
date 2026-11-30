@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-11-29",
+  "built_at": "2026-11-29T20:33:18-08:00",
+  "headline": "Luka Closes in Memphis, USC Routs UCLA 45–10, and UCLA Still Heads to Indy",
+  "teams_activity": {
+    "lakers": 44,
+    "clippers": 37,
+    "rams": 33,
+    "chargers": 28,
+    "usc": 45,
+    "ucla": 55
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 261.16
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 40.0
+    },
+    "editorial_cartoon": {
+      "status": "selected_local_only",
+      "files": [
+        "cartoon/cartoon.jpg",
+        "cartoon/01-airport-gate.jpg",
+        "cartoon/02-final-exam.jpg",
+        "cartoon/03-lakers-elevator.jpg",
+        "cartoon/04-stay-ready.jpg"
+      ],
+      "meta": "cartoon/meta.json"
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2127182064562880907",
+    "https://x.com/Lakers/status/2127185154896756831",
+    "https://x.com/Lakers/status/2127181196987949507",
+    "https://x.com/Lakers/status/2127188417838813566",
+    "https://x.com/UCLAFootball/status/2126896247470797184",
+    "https://x.com/Lakers/status/2127197025045458998",
+    "https://x.com/ShotgunSpr/status/2126893259167256639",
+    "https://x.com/RamsNFL/status/2126798291333722189",
+    "https://x.com/RamsNFL/status/2126813392002499014",
+    "https://x.com/Lakers/status/2127200261995425947",
+    "https://x.com/Lakers/status/2127164778389127433",
+    "https://x.com/mcten/status/2127181884295938346",
+    "https://x.com/chargers/status/2127192990775198065",
+    "https://x.com/LakersReporter/status/2127203224872698110",
+    "https://x.com/RamsNFL/status/2126743235766939889",
+    "https://x.com/RamsNFL/status/2126772687649566726",
+    "https://x.com/StuJRams/status/2127202697824886867",
+    "https://x.com/RamsNFL/status/2127207354177581512",
+    "https://x.com/YahooSports/status/2127213176282390657",
+    "https://x.com/RamsNFL/status/2126775889300017453",
+    "https://x.com/RamsNFL/status/2127206110750969966",
+    "https://x.com/jovanbuha/status/2127181916038435088",
+    "https://x.com/UCLAFootball/status/2126837347966943711",
+    "https://x.com/LakersReporter/status/2127180545801236731",
+    "https://x.com/RamsNFL/status/2127182333904076835"
+  ]
+}

@@ -11,7 +11,7 @@
     "daily-state-of-ai"
   ],
   "date": "2026-12-01",
-  "built_at": "2026-12-01T07:04:51-08:00",
+  "built_at": "2026-12-01T08:58:27-08:00",
   "headline": "Tired Lakers Lose No. 2 Seed in Houston While Riley Pitches USC Playoff Case",
   "teams_activity": {
     "lakers": 53,
@@ -36,8 +36,11 @@
       "duration_seconds": 40.34
     },
     "editorial_cartoon": {
-      "status": "awaiting_human_pick",
-      "file": null
+      "status": "selected_local_only",
+      "files": [
+        "cartoon/cartoon.jpg"
+      ],
+      "meta": "cartoon/meta.json"
     }
   },
   "sources_sample": [

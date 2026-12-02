@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T07:05:24-08:00",
+  "headline": "Clippers Snap Road Drought With Small Ball as USC Hits CFP No. 12 Trap",
+  "teams_activity": {
+    "lakers": 34,
+    "clippers": 35,
+    "rams": 34,
+    "chargers": 19,
+    "usc": 38,
+    "ucla": 44
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 262.47
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 42.28
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2127600603077701959",
+    "https://x.com/krisrhim1/status/2127966785152434593",
+    "https://x.com/RamsNFL/status/2127813728196317461",
+    "https://x.com/RamsNFL/status/2127915649372704835",
+    "https://x.com/RamsNFL/status/2127840159169184050",
+    "https://x.com/LAClippers/status/2127983493263294804",
+    "https://x.com/LAClippers/status/2127984250725228977",
+    "https://x.com/RamsNFL/status/2127855961381716014",
+    "https://x.com/krisrhim1/status/2127962929446191197",
+    "https://x.com/UCLAMBB/status/2127994176189116552",
+    "https://x.com/LAClippers/status/2127999332347757006",
+    "https://x.com/StuJRams/status/2127851075613200810",
+    "https://x.com/krisrhim1/status/2127978269920387527",
+    "https://x.com/krisrhim1/status/2127954406884901190",
+    "https://x.com/uscfb/status/2128127742097117466",
+    "https://x.com/jovanbuha/status/2127632902460670227",
+    "https://x.com/joeylinn_/status/2127983223422812622",
+    "https://x.com/RamsNFL/status/2127908104083849619",
+    "https://x.com/RamsNFL/status/2127945854455877722",
+    "https://x.com/ShotgunSpr/status/2127916753480974832",
+    "https://x.com/UCLAFootball/status/2128098479482519977",
+    "https://x.com/krisrhim1/status/2127968600770441637",
+    "https://x.com/UCLAFootball/status/2128116173074317440",
+    "https://x.com/jovanbuha/status/2127600995895247288",
+    "https://x.com/UCLAFootball/status/2128103121620726237"
+  ]
+}

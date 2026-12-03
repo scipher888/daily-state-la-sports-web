@@ -11,7 +11,7 @@
     "daily-state-of-ai"
   ],
   "date": "2026-12-02",
-  "built_at": "2026-12-02T07:05:24-08:00",
+  "built_at": "2026-12-02T19:06:22-08:00",
   "headline": "Clippers Snap Road Drought With Small Ball as USC Hits CFP No. 12 Trap",
   "teams_activity": {
     "lakers": 34,
@@ -36,8 +36,11 @@
       "duration_seconds": 42.28
     },
     "editorial_cartoon": {
-      "status": "awaiting_human_pick",
-      "file": null
+      "status": "selected_local_only",
+      "files": [
+        "cartoon/cartoon.jpg"
+      ],
+      "meta": "cartoon/meta.json"
     }
   },
   "sources_sample": [

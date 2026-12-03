@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-03",
+  "built_at": "2026-12-03T07:05:14-08:00",
+  "headline": "Luka's 45-Point Triple-Double Rallies Lakers as Clippers Blow 24-Point Lead",
+  "teams_activity": {
+    "lakers": 42,
+    "clippers": 40,
+    "rams": 32,
+    "chargers": 26,
+    "usc": 34,
+    "ucla": 41
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 262.44
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 44.8
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2128332436149059938",
+    "https://x.com/Lakers/status/2128335473789771976",
+    "https://x.com/Lakers/status/2128331711507550379",
+    "https://x.com/UCLAFootball/status/2128143372942819514",
+    "https://x.com/krisrhim1/status/2127966785152434593",
+    "https://x.com/Lakers/status/2128326955460428183",
+    "https://x.com/krisrhim1/status/2128330190619058384",
+    "https://x.com/Lakers/status/2128331132848746496",
+    "https://x.com/Lakers/status/2128327243613253810",
+    "https://x.com/Lakers/status/2128344594622656603",
+    "https://x.com/Lakers/status/2128333021778759881",
+    "https://x.com/Lakers/status/2128324609493905915",
+    "https://x.com/joeylinn_/status/2128380404818473280",
+    "https://x.com/Lakers/status/2128355799617704369",
+    "https://x.com/RamsNFL/status/2128296911891570821",
+    "https://x.com/RamsNFL/status/2128207212929745303",
+    "https://x.com/RamsNFL/status/2128282397347385437",
+    "https://x.com/chargers/status/2128275800080413086",
+    "https://x.com/UCLAFootball/status/2128159483356656104",
+    "https://x.com/UCLAFootball/status/2128145720117170232",
+    "https://x.com/krisrhim1/status/2127962929446191197",
+    "https://x.com/UCLAFootball/status/2128133760789147737",
+    "https://x.com/RamsNFL/status/2128247850458874137",
+    "https://x.com/UCLAFootball/status/2128148404270485904",
+    "https://x.com/chargers/status/2128142143403196822"
+  ]
+}

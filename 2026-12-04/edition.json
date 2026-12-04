@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-04",
+  "built_at": "2026-12-04T07:04:22-08:00",
+  "headline": "Chiefs End Rams' Streak 17–10 as UCLA Lands in Indy for Title Game",
+  "teams_activity": {
+    "lakers": 41,
+    "clippers": 34,
+    "rams": 47,
+    "chargers": 17,
+    "usc": 31,
+    "ucla": 29
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 244.21
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 41.92
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2128332436149059938",
+    "https://x.com/Lakers/status/2128335473789771976",
+    "https://x.com/Lakers/status/2128331711507550379",
+    "https://x.com/krisrhim1/status/2128330190619058384",
+    "https://x.com/Lakers/status/2128566689084146152",
+    "https://x.com/Lakers/status/2128326955460428183",
+    "https://x.com/Lakers/status/2128581285778215093",
+    "https://x.com/Lakers/status/2128331132848746496",
+    "https://x.com/Lakers/status/2128327243613253810",
+    "https://x.com/Lakers/status/2128344594622656603",
+    "https://x.com/LAClippers/status/2128684412598727000",
+    "https://x.com/Lakers/status/2128333021778759881",
+    "https://x.com/joeylinn_/status/2128380404818473280",
+    "https://x.com/Lakers/status/2128610237561073887",
+    "https://x.com/Lakers/status/2128355799617704369",
+    "https://x.com/Lakers/status/2128507297983082978",
+    "https://x.com/Lakers/status/2128534980758323229",
+    "https://x.com/RamsNFL/status/2128710245526688071",
+    "https://x.com/RamsNFL/status/2128702162188517642",
+    "https://x.com/jovanbuha/status/2128635696491720895",
+    "https://x.com/LAClippers/status/2128579977046380784",
+    "https://x.com/chargers/status/2128656279958876171",
+    "https://x.com/mcten/status/2128332936881864861",
+    "https://x.com/LAClippers/status/2128374040817729600",
+    "https://x.com/joeylinn_/status/2128370925150392639"
+  ]
+}

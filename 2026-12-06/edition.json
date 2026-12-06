@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-06",
+  "built_at": "2026-12-06T07:04:47-08:00",
+  "headline": "UCLA Drops Big Ten Title, Beats Gonzaga in OT as Kings Roll & Lakers Divert",
+  "teams_activity": {
+    "lakers": 30,
+    "clippers": 22,
+    "rams": 13,
+    "chargers": 25,
+    "usc": 31,
+    "ucla": 47
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 274.93
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 41.6
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/mcten/status/2129449753343938869",
+    "https://x.com/Lakers/status/2129352989932728526",
+    "https://x.com/mcten/status/2129274613364638178",
+    "https://x.com/LawMurrayTheNU/status/2129091327501697119",
+    "https://x.com/RamsNFL/status/2129319963714625908",
+    "https://x.com/UCLAMBB/status/2129473235385475344",
+    "https://x.com/LAKings/status/2129451132049355087",
+    "https://x.com/USC_Hoops/status/2129353498605257104",
+    "https://x.com/AnaheimDucks/status/2129283771803619380",
+    "https://x.com/TomerAzarly/status/2129120994396881356",
+    "https://x.com/chargers/status/2129260763009454323",
+    "https://x.com/LAKings/status/2129457279946916218",
+    "https://x.com/mcten/status/2129350404945399889",
+    "https://x.com/LAKings/status/2129449957380051053",
+    "https://x.com/chargers/status/2129337015078449440",
+    "https://x.com/AnaheimDucks/status/2129259153395007527",
+    "https://x.com/LAClippers/status/2129350034542252133",
+    "https://x.com/LAClippers/status/2129388546041819276",
+    "https://x.com/LAClippers/status/2129311525576093995",
+    "https://x.com/LAKings/status/2129432954283999318",
+    "https://x.com/USC_Hoops/status/2129378312904654944",
+    "https://x.com/LAKings/status/2129452973042672096",
+    "https://x.com/USC_Hoops/status/2129355134631288891",
+    "https://x.com/ZachCav/status/2129476961718464932",
+    "https://x.com/LAKings/status/2129432506101534862"
+  ]
+}

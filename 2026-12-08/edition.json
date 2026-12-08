@@ -11,7 +11,7 @@
     "daily-state-of-ai"
   ],
   "date": "2026-12-08",
-  "built_at": "2026-12-08T07:04:20-08:00",
+  "built_at": "2026-12-08T12:00:38-08:00",
   "headline": "Chargers Fire McDaniel, Buss Trust Nears Lakers Sale & Riley Fires Back",
   "teams_activity": {
     "lakers": 44,
@@ -36,8 +36,11 @@
       "duration_seconds": 40.98
     },
     "editorial_cartoon": {
-      "status": "awaiting_human_pick",
-      "file": null
+      "status": "selected_local_only",
+      "files": [
+        "cartoon/cartoon.jpg"
+      ],
+      "meta": "cartoon/meta.json"
     }
   },
   "sources_sample": [

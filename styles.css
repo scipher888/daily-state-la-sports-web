@@ -53,6 +53,12 @@ header.site-header {
   border-radius: 999px;
   padding: 4px 10px;
 }
+.site-note {
+  flex-basis: 100%;
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 h1 { font-size: 2rem; line-height: 1.18; margin: 0 0 10px; letter-spacing: -0.02em; }
 h2 { font-size: 1.35rem; margin: 32px 0 12px; color: var(--gold); letter-spacing: -0.01em; }
 h3 { font-size: 1.1rem; margin: 22px 0 8px; color: #f8fafc; }

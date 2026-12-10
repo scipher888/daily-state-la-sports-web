@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-10",
+  "built_at": "2026-12-10T07:04:55-08:00",
+  "headline": "Lakers Buy Doncic 5 Extra Days, Kings Hit .500 & Herbert Resets",
+  "teams_activity": {
+    "lakers": 53,
+    "clippers": 43,
+    "rams": 31,
+    "chargers": 23,
+    "kings": 45,
+    "ducks": 10,
+    "usc": 31,
+    "ucla": 20
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 242.61
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 42.58
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2130671312297156984",
+    "https://x.com/RamsNFL/status/2130792110068494445",
+    "https://x.com/mcten/status/2130830785028800739",
+    "https://x.com/Lakers/status/2130835155896156558",
+    "https://x.com/Lakers/status/2130814761860206918",
+    "https://x.com/mcten/status/2130770258252411345",
+    "https://x.com/Lakers/status/2130776777840812059",
+    "https://x.com/RamsNFL/status/2130701510631653378",
+    "https://x.com/LAKings/status/2130900830450757948",
+    "https://x.com/UCLAFootball/status/2130703942707466516",
+    "https://x.com/jovanbuha/status/2130757867343130662",
+    "https://x.com/jovanbuha/status/2130754347843875088",
+    "https://x.com/RamsNFL/status/2130844024764567695",
+    "https://x.com/krisrhim1/status/2130712703261872379",
+    "https://x.com/LAKings/status/2130902841384730823",
+    "https://x.com/jovanbuha/status/2130753676822417825",
+    "https://x.com/LAKings/status/2130901825364906088",
+    "https://x.com/RamsNFL/status/2130810275276472331",
+    "https://x.com/LAKings/status/2130898798440542592",
+    "https://x.com/LAClippers/status/2130854954130936029",
+    "https://x.com/LAKings/status/2130917495922217274",
+    "https://x.com/UCLAFootball/status/2130797971172434145",
+    "https://x.com/Lakers/status/2130754364230783397",
+    "https://x.com/AnaheimDucks/status/2130775674436943957",
+    "https://x.com/JourdanRodrigue/status/2130714544574210441"
+  ]
+}

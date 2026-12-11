@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-11",
+  "built_at": "2026-12-11T07:04:58-08:00",
+  "headline": "Lakers Snap 1,098-0 Streak vs. Utah as Ducks Win in OT",
+  "teams_activity": {
+    "lakers": 67,
+    "clippers": 36,
+    "rams": 43,
+    "chargers": 36,
+    "kings": 23,
+    "ducks": 43,
+    "usc": 35,
+    "ucla": 18
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 262.13
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 43.54
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2131264500057915841",
+    "https://x.com/AnaheimDucks/status/2131218369978548501",
+    "https://x.com/AnaheimDucks/status/2131229790585991400",
+    "https://x.com/mcten/status/2131297498778173944",
+    "https://x.com/Lakers/status/2131253405607923752",
+    "https://x.com/DanWoikeSports/status/2131264075351121996",
+    "https://x.com/Lakers/status/2131255500205699539",
+    "https://x.com/RamsNFL/status/2131101653822812455",
+    "https://x.com/UCLAFootball/status/2131104431689339132",
+    "https://x.com/Lakers/status/2131251689588175065",
+    "https://x.com/AnaheimDucks/status/2131231588717588547",
+    "https://x.com/joeylinn_/status/2131280703233147368",
+    "https://x.com/RamsNFL/status/2131186394454458795",
+    "https://x.com/jovanbuha/status/2131267314083577966",
+    "https://x.com/AnaheimDucks/status/2131214154241638795",
+    "https://x.com/AnaheimDucks/status/2131220880537874902",
+    "https://x.com/LAKings/status/2131061662996451785",
+    "https://x.com/AnaheimDucks/status/2131198094138384458",
+    "https://x.com/AnaheimDucks/status/2131226264270991361",
+    "https://x.com/TomerAzarly/status/2131282757619745069",
+    "https://x.com/krisrhim1/status/2131225813160714379",
+    "https://x.com/AnaheimDucks/status/2131233022536307127",
+    "https://x.com/ZachCav/status/2131220436583407651",
+    "https://x.com/RamsNFL/status/2131146957863227786",
+    "https://x.com/RamsNFL/status/2131041255643897888"
+  ]
+}

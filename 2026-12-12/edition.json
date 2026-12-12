@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-12",
+  "built_at": "2026-12-12T07:03:56-08:00",
+  "headline": "NBA Admits Lakers Ref Miss as Kings Split, Clippers Flexed & Bruins Hit 10-0",
+  "teams_activity": {
+    "lakers": 32,
+    "clippers": 49,
+    "rams": 36,
+    "chargers": 25,
+    "kings": 44,
+    "ducks": 13,
+    "usc": 23,
+    "ucla": 37
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 249.98
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 39.38
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2131559157484736964",
+    "https://x.com/Lakers/status/2131562201433718830",
+    "https://x.com/RamsNFL/status/2131433881417154944",
+    "https://x.com/chargers/status/2131463881382052345",
+    "https://x.com/mcten/status/2131513864034623939",
+    "https://x.com/AnaheimDucks/status/2131426283426845126",
+    "https://x.com/DanWoikeSports/status/2131512416957796780",
+    "https://x.com/UCLAFootball/status/2131570950269509948",
+    "https://x.com/RamsNFL/status/2131464034511970809",
+    "https://x.com/DooleyLAK/status/2131596023546204524",
+    "https://x.com/TomerAzarly/status/2131464384593727913",
+    "https://x.com/RamsNFL/status/2131508341516231089",
+    "https://x.com/RamsNFL/status/2131539528632734148",
+    "https://x.com/LAKings/status/2131608700418990286",
+    "https://x.com/RamsNFL/status/2131477042076225603",
+    "https://x.com/RamsNFL/status/2131530310873665866",
+    "https://x.com/UCLAWBB/status/2131613973753839757",
+    "https://x.com/StuJRams/status/2131498703584371182",
+    "https://x.com/USC_Hoops/status/2131512578937442437",
+    "https://x.com/RamsNFL/status/2131554639300456529",
+    "https://x.com/chargers/status/2131500220794249632",
+    "https://x.com/Allinonecappers/status/2131598816126099694",
+    "https://x.com/DooleyLAK/status/2131640994848555066",
+    "https://x.com/mayorNHL/status/2131596161647776190",
+    "https://x.com/LAKings/status/2131608072296759760"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-13",
+  "built_at": "2026-12-13T07:04:18-08:00",
+  "headline": "Stafford Plays Through Elbow Sprain Before 49ers as Kings, Ducks Drop 3-2",
+  "teams_activity": {
+    "lakers": 17,
+    "clippers": 49,
+    "rams": 30,
+    "chargers": 40,
+    "kings": 35,
+    "ducks": 46,
+    "usc": 34,
+    "ucla": 23
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 260.85
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 42.28
+    },
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2131785398040903995",
+    "https://x.com/RamsNFL/status/2131796223074119760",
+    "https://x.com/tommykippes2/status/2131985962062553095",
+    "https://x.com/AnaheimDucks/status/2131910912986755329",
+    "https://x.com/krisrhim1/status/2131964328761028770",
+    "https://x.com/RamsNFL/status/2131862908862669182",
+    "https://x.com/DanWoikeSports/status/2131862519073693785",
+    "https://x.com/AnaheimDucks/status/2131917305911333261",
+    "https://x.com/RamsNFL/status/2131920961515798803",
+    "https://x.com/FightOnRusty/status/2131836632806699430",
+    "https://x.com/RamsNFL/status/2131922533423390810",
+    "https://x.com/AnaheimDucks/status/2131932377962491919",
+    "https://x.com/BrknBallsCT/status/2131824092089373068",
+    "https://x.com/AnaheimDucks/status/2131941246575014316",
+    "https://x.com/AnaheimDucks/status/2131879726419787797",
+    "https://x.com/krisrhim1/status/2131782544576098556",
+    "https://x.com/LAClippers/status/2131876051932561861",
+    "https://x.com/LAKings/status/2131971655492878715",
+    "https://x.com/AnaheimDucks/status/2131902033766818197",
+    "https://x.com/chargers/status/2131911257649492456",
+    "https://x.com/LAKings/status/2131964348621013353",
+    "https://x.com/joeylinn_/status/2131972175259382265",
+    "https://x.com/krisrhim1/status/2131962971119350218",
+    "https://x.com/RamsNFL/status/2131862924356690236",
+    "https://x.com/JesseGarciasae1/status/2131811349458268387"
+  ]
+}

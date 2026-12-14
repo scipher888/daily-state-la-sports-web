@@ -100,6 +100,49 @@ video.vertical-short {
   border: 1px solid var(--border);
   background: #000;
 }
+.pov-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 12px;
+}
+.pov-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+}
+.pov-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.pov-team {
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--gold);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.pov-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text);
+  background: rgba(96, 165, 250, 0.18);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+.pov-title {
+  font-size: 0.92rem;
+  color: #e2e8f0;
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
 figure.cartoon {
   margin: 0;
   text-align: center;

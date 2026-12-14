@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-14",
+  "built_at": "2026-12-14T07:09:26-08:00",
+  "headline": "Rams Stumble, Chargers Drop a 41-18 Scorigami & Clippers Blow 24-Pt Lead",
+  "teams_activity": {
+    "lakers": 34,
+    "clippers": 49,
+    "rams": 43,
+    "chargers": 42,
+    "kings": 11,
+    "ducks": 47,
+    "usc": 38,
+    "ucla": 42
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 279.42
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 39.38
+    },
+    "pov_shorts": [
+      {
+        "slug": "chargers",
+        "team": "Los Angeles Chargers",
+        "pov_type": "Player POV",
+        "subject": "Justin Herbert",
+        "title": "Unleashed for a 41-18 Scorigami After the OC Firing",
+        "voice": "atlas",
+        "visual_style": "hybrid",
+        "file": "shorts/chargers/short.mp4",
+        "contact_sheet": "shorts/chargers/contact-sheet.png",
+        "duration_seconds": 39.38
+      },
+      {
+        "slug": "clippers",
+        "team": "LA Clippers",
+        "pov_type": "Fan POV",
+        "subject": "Clippers Fan",
+        "title": "Watching a 24-Point Lead Evaporate Against Wembanyama",
+        "voice": "rex",
+        "visual_style": "pure_code",
+        "file": "shorts/clippers/short.mp4",
+        "contact_sheet": "shorts/clippers/contact-sheet.png",
+        "duration_seconds": 42.28
+      },
+      {
+        "slug": "ducks",
+        "team": "Anaheim Ducks",
+        "pov_type": "Player POV",
+        "subject": "Leo Carlsson",
+        "title": "Silencing Toronto With 6:09 Left",
+        "voice": "rex",
+        "visual_style": "hybrid",
+        "file": "shorts/ducks/short.mp4",
+        "contact_sheet": "shorts/ducks/contact-sheet.png",
+        "duration_seconds": 37.14
+      },
+      {
+        "slug": "lakers",
+        "team": "Los Angeles Lakers",
+        "pov_type": "Fan POV",
+        "subject": "Lakers Fan",
+        "title": "Bracing for Pelicans Night Without Luka Again",
+        "voice": "eve",
+        "visual_style": "hybrid",
+        "file": "shorts/lakers/short.mp4",
+        "contact_sheet": "shorts/lakers/contact-sheet.png",
+        "duration_seconds": 38.74
+      },
+      {
+        "slug": "rams",
+        "team": "Los Angeles Rams",
+        "pov_type": "Fan POV",
+        "subject": "Rams Fan",
+        "title": "Watching the 49ers Clinch While Refreshing Buffalo vs. Green Bay",
+        "voice": "atlas",
+        "visual_style": "hybrid",
+        "file": "shorts/rams/short.mp4",
+        "contact_sheet": "shorts/rams/contact-sheet.png",
+        "duration_seconds": 38.4
+      },
+      {
+        "slug": "ucla",
+        "team": "UCLA Men's Basketball",
+        "pov_type": "Player POV",
+        "subject": "Trent Perry",
+        "title": "22 Points in a Half to Light Up Seattle",
+        "voice": "rex",
+        "visual_style": "hybrid",
+        "file": "shorts/ucla/short.mp4",
+        "contact_sheet": "shorts/ucla/contact-sheet.png",
+        "duration_seconds": 35.52
+      },
+      {
+        "slug": "usc",
+        "team": "USC Men's Basketball",
+        "pov_type": "Player POV",
+        "subject": "Rodney Rice",
+        "title": "Returning From the Bench to Beat No. 8 Texas Tech",
+        "voice": "atlas",
+        "visual_style": "hybrid",
+        "file": "shorts/usc/short.mp4",
+        "contact_sheet": "shorts/usc/contact-sheet.png",
+        "duration_seconds": 35.88
+      }
+    ],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/chargers/status/2132267776320647291",
+    "https://x.com/chargers/status/2132299646185988152",
+    "https://x.com/chargers/status/2132289527033258306",
+    "https://x.com/chargers/status/2132269250077442447",
+    "https://x.com/chargers/status/2132266976802431099",
+    "https://x.com/AnaheimDucks/status/2132304180018889122",
+    "https://x.com/chargers/status/2132293275424116831",
+    "https://x.com/AnaheimDucks/status/2132316577962061829",
+    "https://x.com/chargers/status/2132265541943669007",
+    "https://x.com/mcten/status/2132214079901389071",
+    "https://x.com/Lakers/status/2132173716477927431",
+    "https://x.com/USC_Hoops/status/2132222208919675197",
+    "https://x.com/chargers/status/2132276586464653556",
+    "https://x.com/mcten/status/2132279695576387647",
+    "https://x.com/AnaheimDucks/status/2132315582834065629",
+    "https://x.com/AnaheimDucks/status/2132301808987197926",
+    "https://x.com/RamsNFL/status/2132269700717641842",
+    "https://x.com/AnaheimDucks/status/2132307805269008414",
+    "https://x.com/AnaheimDucks/status/2132304784330014989",
+    "https://x.com/mcten/status/2132223412521320708",
+    "https://x.com/chargers/status/2132229135732978063",
+    "https://x.com/jovanbuha/status/2132208422875722220",
+    "https://x.com/jovanbuha/status/2132214163435090389",
+    "https://x.com/jovanbuha/status/2132209594839822347",
+    "https://x.com/chargers/status/2132254826352521685"
+  ]
+}

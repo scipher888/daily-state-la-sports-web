@@ -11,7 +11,7 @@
     "daily-state-of-ai"
   ],
   "date": "2026-12-13",
-  "built_at": "2026-12-13T07:04:18-08:00",
+  "built_at": "2026-12-13T21:07:59-08:00",
   "headline": "Stafford Plays Through Elbow Sprain Before 49ers as Kings, Ducks Drop 3-2",
   "teams_activity": {
     "lakers": 17,
@@ -38,8 +38,11 @@
       "duration_seconds": 42.28
     },
     "editorial_cartoon": {
-      "status": "awaiting_human_pick",
-      "file": null
+      "status": "selected_local_only",
+      "files": [
+        "cartoon/cartoon.jpg"
+      ],
+      "meta": "cartoon/meta.json"
     }
   },
   "sources_sample": [

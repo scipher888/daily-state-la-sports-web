@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-15",
+  "built_at": "2026-12-15T07:07:08-08:00",
+  "headline": "Lakers Win Without Luka, Spectrum Shuts Down TV & Rams Lose Starting Tackle",
+  "teams_activity": {
+    "lakers": 58,
+    "clippers": 32,
+    "rams": 30,
+    "chargers": 34,
+    "kings": 32,
+    "ducks": 26,
+    "usc": 37,
+    "ucla": 18
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 266.93
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 43.84
+    },
+    "pov_shorts": [
+      {
+        "slug": "chargers",
+        "team": "Los Angeles Chargers",
+        "pov_type": "Player POV",
+        "subject": "Bud Dupree",
+        "title": "From 41-18 Scorigami to Monday Release",
+        "voice": "atlas",
+        "visual_style": "hybrid",
+        "file": "shorts/chargers/short.mp4",
+        "contact_sheet": "shorts/chargers/contact-sheet.png",
+        "duration_seconds": 36.48
+      },
+      {
+        "slug": "lakers",
+        "team": "Los Angeles Lakers",
+        "pov_type": "Player POV",
+        "subject": "Jake LaRavia",
+        "title": "From Out of the Rotation to Owning the Fourth",
+        "voice": "atlas",
+        "visual_style": "hybrid",
+        "file": "shorts/lakers/short.mp4",
+        "contact_sheet": "shorts/lakers/contact-sheet.png",
+        "duration_seconds": 43.84
+      },
+      {
+        "slug": "rams",
+        "team": "Los Angeles Rams",
+        "pov_type": "Fan POV",
+        "subject": "Rams Fan",
+        "title": "Season-Ending Line Injury Leaves Offense on Duct Tape",
+        "voice": "rex",
+        "visual_style": "hybrid",
+        "file": "shorts/rams/short.mp4",
+        "contact_sheet": "shorts/rams/contact-sheet.png",
+        "duration_seconds": 41.3
+      },
+      {
+        "slug": "ucla",
+        "team": "UCLA Bruins",
+        "pov_type": "Fan POV",
+        "subject": "Bruin Fan",
+        "title": "No. 9 Hoops & Three All-Americans Put Westwood on Top",
+        "voice": "eve",
+        "visual_style": "hybrid",
+        "file": "shorts/ucla/short.mp4",
+        "contact_sheet": "shorts/ucla/contact-sheet.png",
+        "duration_seconds": 41.92
+      },
+      {
+        "slug": "usc",
+        "team": "USC Trojans",
+        "pov_type": "Fan POV",
+        "subject": "Trojan Fan",
+        "title": "Monday Whiplash: Football Losses vs. Top-15 Hoops",
+        "voice": "eve",
+        "visual_style": "hybrid",
+        "file": "shorts/usc/short.mp4",
+        "contact_sheet": "shorts/usc/contact-sheet.png",
+        "duration_seconds": 44.18
+      }
+    ],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2132709972391940471",
+    "https://x.com/Lakers/status/2132709748684574721",
+    "https://x.com/Lakers/status/2132711865201668607",
+    "https://x.com/Lakers/status/2132711143814865287",
+    "https://x.com/TomerAzarly/status/2132663570223796557",
+    "https://x.com/Lakers/status/2132718663660937245",
+    "https://x.com/AnaheimDucks/status/2132542419107528706",
+    "https://x.com/Lakers/status/2132702790506164345",
+    "https://x.com/Lakers/status/2132722397069668518",
+    "https://x.com/Lakers/status/2132705037914927261",
+    "https://x.com/chargers/status/2132555556766491044",
+    "https://x.com/UCLAFootball/status/2132525779980599735",
+    "https://x.com/Lakers/status/2132706200215298264",
+    "https://x.com/chargers/status/2132518622140711330",
+    "https://x.com/chargers/status/2132633403623448630",
+    "https://x.com/mcten/status/2132729279251357715",
+    "https://x.com/chargers/status/2132580738277228755",
+    "https://x.com/chargers/status/2132642294872580565",
+    "https://x.com/world_athelete/status/2132655237722788339",
+    "https://x.com/sarahbarshop/status/2132597992813379737",
+    "https://x.com/USC_Hoops/status/2132540881131704367",
+    "https://x.com/jovanbuha/status/2132709840061628771",
+    "https://x.com/FlyByKnite/status/2132637695658872971",
+    "https://x.com/LakersReporter/status/2132715171797938517",
+    "https://x.com/StuJRams/status/2132596906039885861"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-16",
+  "built_at": "2026-12-16T05:38:15-08:00",
+  "headline": "Lakers Cry Theft on Charter, Ty Lue Named in DOJ Filing & Kings Blanked",
+  "teams_activity": {
+    "lakers": 48,
+    "clippers": 27,
+    "rams": 27,
+    "chargers": 27,
+    "kings": 29,
+    "ducks": 33,
+    "usc": 22,
+    "ucla": 17
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve",
+      "duration_seconds": 253.82
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 40.34
+    },
+    "pov_shorts": [
+      {
+        "slug": "chargers",
+        "team": "Los Angeles Chargers",
+        "pov_type": "Fan POV",
+        "subject": "SoFi Season-Ticket Holder",
+        "title": "Two Hundred Dollars to Be Outnumbered at Home",
+        "voice": "atlas",
+        "visual_style": "code_archetype",
+        "visual_archetype": "jumbotron_hype_reel",
+        "music_track": "gridiron_brass_cadence",
+        "file": "shorts/chargers/short.mp4",
+        "contact_sheet": "shorts/chargers/contact-sheet.png",
+        "duration_seconds": 37.78
+      },
+      {
+        "slug": "clippers",
+        "team": "LA Clippers",
+        "pov_type": "Fan POV",
+        "subject": "Ty Lue & Locker-Room Trust",
+        "title": "Secrets Sold Behind Ty Lue's Back",
+        "voice": "atlas",
+        "visual_style": "code_archetype",
+        "visual_archetype": "tunnel_noir",
+        "music_track": "tunnel_noir_piano",
+        "file": "shorts/clippers/short.mp4",
+        "contact_sheet": "shorts/clippers/contact-sheet.png",
+        "duration_seconds": 36.44
+      },
+      {
+        "slug": "ducks",
+        "team": "Anaheim Ducks",
+        "pov_type": "Player POV",
+        "subject": "Leo Carlsson",
+        "title": "Back Home in Orange County After the Toronto Storm",
+        "voice": "eve",
+        "visual_style": "code_archetype",
+        "visual_archetype": "telestrator_chalkboard",
+        "music_track": "underdog_strings_rise",
+        "file": "shorts/ducks/short.mp4",
+        "contact_sheet": "shorts/ducks/contact-sheet.png",
+        "duration_seconds": 37.12
+      },
+      {
+        "slug": "kings",
+        "team": "Los Angeles Kings",
+        "pov_type": "Player POV",
+        "subject": "Mikey Anderson",
+        "title": "Thirty Shots, Zero Goals in Detroit",
+        "voice": "rex",
+        "visual_style": "code_archetype",
+        "visual_archetype": "telestrator_chalkboard",
+        "music_track": "ice_organ_overdrive",
+        "file": "shorts/kings/short.mp4",
+        "contact_sheet": "shorts/kings/contact-sheet.png",
+        "duration_seconds": 39.04
+      },
+      {
+        "slug": "lakers",
+        "team": "Los Angeles Lakers",
+        "pov_type": "Fan POV",
+        "subject": "Lakers Diehard & TV Blackout",
+        "title": "Amounts to Theft: Lakers vs. Charter",
+        "voice": "rex",
+        "visual_style": "code_archetype",
+        "visual_archetype": "tabloid_print_rip",
+        "music_track": "backpage_jazz_funk",
+        "file": "shorts/lakers/short.mp4",
+        "contact_sheet": "shorts/lakers/contact-sheet.png",
+        "duration_seconds": 40.34
+      },
+      {
+        "slug": "ucla",
+        "team": "UCLA Bruins",
+        "pov_type": "Player POV",
+        "subject": "Samuel Omosigho",
+        "title": "Sixth Bruin Linebacker in Consensus History",
+        "voice": "eve",
+        "visual_style": "code_archetype",
+        "visual_archetype": "jumbotron_hype_reel",
+        "music_track": "buzzer_hype_synth",
+        "file": "shorts/ucla/short.mp4",
+        "contact_sheet": "shorts/ucla/contact-sheet.png",
+        "duration_seconds": 39.68
+      },
+      {
+        "slug": "usc",
+        "team": "USC Trojans",
+        "pov_type": "Fan POV",
+        "subject": "Trojan Faithful",
+        "title": "Portal Shock and a Number-Four Tipoff Tonight",
+        "voice": "rex",
+        "visual_style": "code_archetype",
+        "visual_archetype": "tabloid_print_rip",
+        "music_track": "la_boom_bap_gold",
+        "file": "shorts/usc/short.mp4",
+        "contact_sheet": "shorts/usc/contact-sheet.png",
+        "duration_seconds": 40.64
+      }
+    ],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2132883521496834515",
+    "https://x.com/Lakers/status/2132982788303302662",
+    "https://x.com/AnaheimDucks/status/2132951335586697298",
+    "https://x.com/Lakers/status/2132868283510485080",
+    "https://x.com/Lakers/status/2132905780479209785",
+    "https://x.com/Lakers/status/2132929117687566760",
+    "https://x.com/chargers/status/2132951668987920628",
+    "https://x.com/ZachCav/status/2132929956137345159",
+    "https://x.com/Lakers/status/2132854443741720890",
+    "https://x.com/Lakers/status/2133004178993840453",
+    "https://x.com/LombardiHimself/status/2132978667727081521",
+    "https://x.com/Lakers/status/2132840601112740071",
+    "https://x.com/DanWoikeSports/status/2132880409558212749",
+    "https://x.com/Lakers/status/2132995430287876528",
+    "https://x.com/mcten/status/2132882776026485218",
+    "https://x.com/DanWoikeSports/status/2132875130540064962",
+    "https://x.com/ShotgunSpr/status/2132945744751644889",
+    "https://x.com/USC_Hoops/status/2132885118574567791",
+    "https://x.com/mcten/status/2133003322567389202",
+    "https://x.com/LAClippers/status/2133002802373025904",
+    "https://x.com/UCLAFootball/status/2132889648380948482",
+    "https://x.com/RamsNFL/status/2132943502422200708",
+    "https://x.com/Lakers/status/2132943788964552906",
+    "https://x.com/RamsNFL/status/2132928683287470470",
+    "https://x.com/JL_Chapman/status/2133009579646865549"
+  ]
+}

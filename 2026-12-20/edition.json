@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-20",
+  "built_at": "2026-12-20T05:39:56-08:00",
+  "headline": "Lakers Shock Denver Sans Luka; Clippers, Brady & Rams Debates",
+  "teams_activity": {
+    "lakers": 62,
+    "clippers": 31,
+    "rams": 23,
+    "chargers": 22,
+    "kings": 37,
+    "ducks": 18,
+    "usc": 42,
+    "ucla": 35
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 432.1
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 36.67
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 68.37
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 10.79,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "LAL @ MIN",
+      "title": "Adou Thiero Skies for Alley-Oop Slam Over Rudy Gobert",
+      "subtitle": "Broadcast fly-in → 6'8\" finisher POV (real time) → 6'5\" lob passer POV (0.45x slow-mo)",
+      "players_pov": [
+        "Adou Thiero (#1, 6'8\")",
+        "Austin Reaves (#15, 6'5\")"
+      ],
+      "physics_notes": "Target Center cut from far wing, lob from X=7.0m Y=-2.2m to 10'10\" (3.35m) catch apex above 3.048m rim, Newtonian g=9.81 m/s² arc.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50822917/adou-thiero-takes-flight-alley-oop-slam",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 8,
+        "FAIL": 1,
+        "NEEDS-HUMAN": 6,
+        "ERROR": 0,
+        "total": 15,
+        "needs_human_categories": {
+          "missing_primary_context": 3,
+          "debate_characterization": 1,
+          "unverified_background": 1,
+          "framing_or_emphasis": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2134509761077108761",
+    "https://x.com/Lakers/status/2134508968613753123",
+    "https://x.com/Lakers/status/2134516501818519791",
+    "https://x.com/Lakers/status/2134510302695956804",
+    "https://x.com/LakersReporter/status/2134512563505504342",
+    "https://x.com/Lakers/status/2134526993115005342",
+    "https://x.com/LAClippers/status/2134418935131058618",
+    "https://x.com/Lakers/status/2134511948410827009",
+    "https://x.com/mcten/status/2134521008594026556",
+    "https://x.com/Lakers/status/2134508639700582478",
+    "https://x.com/DanWoikeSports/status/2134508879895781518",
+    "https://x.com/exoticchiefer0/status/2134342886942724572",
+    "https://x.com/mcten/status/2134509418930962861",
+    "https://x.com/Lakers/status/2134499874301452741",
+    "https://x.com/Lakers/status/2134513716360265975",
+    "https://x.com/Lakers/status/2134484799545028774",
+    "https://x.com/DanWoikeSports/status/2134530608806449643",
+    "https://x.com/mcten/status/2134509712955879856",
+    "https://x.com/DanWoikeSports/status/2134514716588564980",
+    "https://x.com/mcten/status/2134522052468167153",
+    "https://x.com/DanWoikeSports/status/2134511593073614883",
+    "https://x.com/AnaheimDucks/status/2134332266256183756",
+    "https://x.com/RamsNFL/status/2134399623913414681",
+    "https://x.com/chargers/status/2134423539058979113",
+    "https://x.com/LakersReporter/status/2134522490693222495"
+  ]
+}

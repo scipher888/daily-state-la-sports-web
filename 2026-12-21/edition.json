@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-21",
+  "built_at": "2026-12-21T05:39:18-08:00",
+  "headline": "Rams Rally Past Cowboys as Clips Skid and Luka Returns",
+  "teams_activity": {
+    "lakers": 36,
+    "clippers": 47,
+    "rams": 48,
+    "chargers": 26,
+    "kings": 32,
+    "ducks": 49,
+    "usc": 45,
+    "ucla": 35
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 411.62
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 44.37
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 67.73
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 8.63,
+      "sport": "football",
+      "team": "Rams",
+      "matchup": "DAL @ LAR",
+      "title": "Dak Prescott 4-Yard Goal-Line TD Scramble vs. Rams Defense",
+      "subtitle": "Broadcast fly-in -> Dak Prescott #4 QB POV (6'2\") -> Quentin Lake #37 closing POV (0.55x)",
+      "players_pov": [
+        "Dak Prescott (#4, 6'2\")",
+        "Quentin Lake (#37, 6'1\")"
+      ],
+      "physics_notes": "Shotgun snap at LA 4-yd line (X=12.80m), interior clogged by Donald #99 & Garrett #95, Prescott cuts left B-gap and dives across goal line (X=9.14m) with g=9.81 m/s^2 leap.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50841474/dak-prescott-keeps-a-cowboys-td",
+      "reference_source_label": "ESPN HD Highlight (NFL)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 9,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 6,
+        "ERROR": 0,
+        "total": 15,
+        "needs_human_categories": {
+          "missing_primary_context": 2,
+          "debate_characterization": 2,
+          "unverified_background": 1,
+          "framing_or_emphasis": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2134793468967072166",
+    "https://x.com/RamsNFL/status/2134807696339775768",
+    "https://x.com/Lakers/status/2134666382830600582",
+    "https://x.com/Lakers/status/2134680229973004446",
+    "https://x.com/GTAWikiOfficial/status/2134654478649368598",
+    "https://x.com/RamsNFL/status/2134826184882184346",
+    "https://x.com/Lakers/status/2134713945072300247",
+    "https://x.com/Lakers/status/2134743137327448187",
+    "https://x.com/Lakers/status/2134819893774070146",
+    "https://x.com/RamsNFL/status/2134834992488620358",
+    "https://x.com/krisrhim1/status/2134769879459000501",
+    "https://x.com/RamsNFL/status/2134876519902425190",
+    "https://x.com/RamsNFL/status/2134860932513935396",
+    "https://x.com/RamsNFL/status/2134821185179578412",
+    "https://x.com/mcten/status/2134818700062859265",
+    "https://x.com/RamsNFL/status/2134827442850157040",
+    "https://x.com/RamsNFL/status/2134817206525730979",
+    "https://x.com/AnaheimDucks/status/2134824968483737781",
+    "https://x.com/jovanbuha/status/2134839915032756268",
+    "https://x.com/joeylinn_/status/2134899448287576304",
+    "https://x.com/JourdanRodrigue/status/2134866832364597335",
+    "https://x.com/krisrhim1/status/2134704478893035600",
+    "https://x.com/RamsNFL/status/2134832276169281769",
+    "https://x.com/RamsNFL/status/2134833256533299217",
+    "https://x.com/StuJRams/status/2134853588883329330"
+  ]
+}

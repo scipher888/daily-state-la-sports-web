@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-23",
+  "built_at": "2026-12-23T05:41:14-08:00",
+  "headline": "NBA Rest Debate, Rams Crunch, Chargers Tank Bowl & Kings Rout",
+  "teams_activity": {
+    "lakers": 43,
+    "clippers": 45,
+    "rams": 38,
+    "chargers": 28,
+    "kings": 39,
+    "ducks": 39,
+    "usc": 40,
+    "ucla": 37
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 391.45
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 38.93
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 64.53
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 9.63,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "IND @ LAL",
+      "title": "Larry Nance Jr. Rocks the Rim With Slam Dunk",
+      "subtitle": "Broadcast fly-in -> 6'8\" dunker POV (real time) -> 7'0\" defender POV (0.45x slow-mo)",
+      "players_pov": [
+        "Larry Nance Jr. (#22, 6'8\")",
+        "Walker Kessler (#14, 7'0\")"
+      ],
+      "physics_notes": "ESPN PBP Q3 4:12 coord=(26,2), 1-foot dunk off Johnny Furphy pocket pass, 0.85m vertical leap to 10'0\" rim apex, Newtonian g=9.81 m/s^2 post-dunk drop.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50854958/larry-nance-jr-rocks-rim-powerful-slam-dunk",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 8,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 8,
+        "ERROR": 0,
+        "total": 16,
+        "needs_human_categories": {
+          "missing_primary_context": 4,
+          "debate_characterization": 2,
+          "framing_or_emphasis": 1,
+          "unverified_background": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2135548446346207404",
+    "https://x.com/Lakers/status/2135492635544654035",
+    "https://x.com/RamsNFL/status/2135498155009647082",
+    "https://x.com/Lakers/status/2135389920617234557",
+    "https://x.com/RamsNFL/status/2135511954362122586",
+    "https://x.com/Lakers/status/2135448073187049501",
+    "https://x.com/Lakers/status/2135465900077944902",
+    "https://x.com/uscfb/status/2135435431739297971",
+    "https://x.com/Lakers/status/2135435198435033296",
+    "https://x.com/RamsNFL/status/2135525801994912037",
+    "https://x.com/Lakers/status/2135526046623789430",
+    "https://x.com/NFLMedia/status/2135403502126178368",
+    "https://x.com/Lakers/status/2135405013480456218",
+    "https://x.com/ProGridSports/status/2135404495441940893",
+    "https://x.com/LAKings/status/2135593583717589183",
+    "https://x.com/LAKings/status/2135582576504901969",
+    "https://x.com/RamsNFL/status/2135535287111708798",
+    "https://x.com/chargers/status/2135405441719132246",
+    "https://x.com/LAKings/status/2135595289289593268",
+    "https://x.com/uscfb/status/2135480299907940370",
+    "https://x.com/uscfb/status/2135525926092075132",
+    "https://x.com/LAKings/status/2135576105444676036",
+    "https://x.com/LAKings/status/2135583734384693314",
+    "https://x.com/RamsNFL/status/2135450308260343825",
+    "https://x.com/RamsNFL/status/2135480503604068397"
+  ]
+}

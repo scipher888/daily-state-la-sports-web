@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-24",
+  "built_at": "2026-12-24T05:39:33-08:00",
+  "headline": "Lakers Routed and Sued; Clippers Win, Adams Out",
+  "teams_activity": {
+    "lakers": 66,
+    "clippers": 51,
+    "rams": 42,
+    "chargers": 31,
+    "kings": 22,
+    "ducks": 26,
+    "usc": 25,
+    "ucla": 17
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 416.08
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 39.91
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 64.21
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 10.04,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "DEN @ LAL",
+      "title": "Jamal Murray Drains 27-Foot Three Over Lakers Closeout",
+      "subtitle": "Broadcast fly-in -> 6'4\" shooter POV (real time) -> 7'0\" defender POV (0.45x slow-mo)",
+      "players_pov": [
+        "Jamal Murray (#27, 6'4\")",
+        "Walker Kessler (#14, 7'0\")"
+      ],
+      "physics_notes": "27.1-ft wing three from (8.25, -4.65) over #4 and 7'0\" Walker Kessler (#14) closeout, 1.30s ballistic flight (g=9.81 m/s^2, 16.2 ft apex) to (1.60, 0.0, 3.048) rim.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50871177/jamal-murray-knocks-3-pointer",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 10,
+        "FAIL": 1,
+        "NEEDS-HUMAN": 6,
+        "ERROR": 0,
+        "total": 17,
+        "needs_human_categories": {
+          "unverified_background": 3,
+          "missing_primary_context": 2,
+          "debate_characterization": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2135972252311257465",
+    "https://x.com/mcten/status/2135974203509936604",
+    "https://x.com/RamsNFL/status/2135812148584698352",
+    "https://x.com/krisrhim1/status/2135938166808858803",
+    "https://x.com/LAClippers/status/2135991758395936770",
+    "https://x.com/LAClippers/status/2135982056614273068",
+    "https://x.com/LAClippers/status/2135980641804288464",
+    "https://x.com/mcten/status/2135963921823740246",
+    "https://x.com/RamsNFL/status/2135895734062891189",
+    "https://x.com/AnaheimDucks/status/2135802248697622854",
+    "https://x.com/LAKings/status/2135838280902221877",
+    "https://x.com/RamsNFL/status/2135906295333147097",
+    "https://x.com/joeylinn_/status/2136004568052027898",
+    "https://x.com/joeylinn_/status/2135991948083376220",
+    "https://x.com/AnaheimDucks/status/2135805138384175527",
+    "https://x.com/mcten/status/2135983694934614143",
+    "https://x.com/LAKings/status/2135774307859259551",
+    "https://x.com/uscfb/status/2135803997839933603",
+    "https://x.com/LAClippers/status/2135997259217240314",
+    "https://x.com/joeylinn_/status/2135994465076801623",
+    "https://x.com/uscfb/status/2135894539613430074",
+    "https://x.com/RamsNFL/status/2135805139571343847",
+    "https://x.com/MLFootball/status/2135922355742384576",
+    "https://x.com/uscfb/status/2135919258735726593",
+    "https://x.com/uscfb/status/2135844943755100663"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-25",
+  "built_at": "2026-12-25T05:39:38-08:00",
+  "headline": "Doncic Out for LeBron's LA Return; Rams Test Seattle on Christmas",
+  "teams_activity": {
+    "lakers": 39,
+    "clippers": 47,
+    "rams": 38,
+    "chargers": 21,
+    "kings": 21,
+    "ducks": 15,
+    "usc": 27,
+    "ucla": 10
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 416.71
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 40.88
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 62.27
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 9.63,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "DEN @ LAL",
+      "title": "Austin Reaves Splits Traffic for High-Arcing And-1 Floater",
+      "subtitle": "Broadcast fly-in -> 6'5\" driver POV (real time) -> 6'4\" defender POV (0.45x slow-mo)",
+      "players_pov": [
+        "Austin Reaves (#15, 6'5\")",
+        "Jamal Murray (#27, 6'4\")"
+      ],
+      "physics_notes": "2nd-quarter lane drive to (4.15, -0.55), foul contact by Jamal Murray (#27), high-arcing floater release at 8'3\" (z=2.52m) peaking at 12'10\" (3.91m, g=9.81 m/s^2) before dropping cleanly at (1.60, 0.0, 3.048).",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50870915/austin-reaves-gets-1-fall",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 6,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 9,
+        "ERROR": 0,
+        "total": 15,
+        "needs_human_categories": {
+          "missing_primary_context": 4,
+          "unverified_background": 2,
+          "debate_characterization": 2,
+          "framing_or_emphasis": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2136258126504456237",
+    "https://x.com/Lakers/status/2136220389156204945",
+    "https://x.com/RamsNFL/status/2136144879738827238",
+    "https://x.com/LakeShowYo/status/2136213959837667420",
+    "https://x.com/mcten/status/2136272233324843442",
+    "https://x.com/YanPeronn/status/2136346599064256832",
+    "https://x.com/RamsNFL/status/2136205275694858721",
+    "https://x.com/AnaheimDucks/status/2136175075350950015",
+    "https://x.com/Lakers/status/2136235481075794084",
+    "https://x.com/LAClippers/status/2136179483468275742",
+    "https://x.com/chargers/status/2136175576406782430",
+    "https://x.com/RamsNFL/status/2136269444574040443",
+    "https://x.com/mcten/status/2136267021642035402",
+    "https://x.com/FemaleSportsHub/status/2136072396628967531",
+    "https://x.com/RamsNFL/status/2136249459252281522",
+    "https://x.com/RamsNFL/status/2136175075522933185",
+    "https://x.com/DanWoikeSports/status/2136267310432411863",
+    "https://x.com/uscfb/status/2136212750733135958",
+    "https://x.com/chargers/status/2136273974544019575",
+    "https://x.com/uscfb/status/2136243757603524862",
+    "https://x.com/LAClippers/status/2136199734230651333",
+    "https://x.com/RamsNFL/status/2136229241222303781",
+    "https://x.com/RamsNFL/status/2136250493303435366",
+    "https://x.com/uscfb/status/2136176963949600998",
+    "https://x.com/LAClippers/status/2136172397145608366"
+  ]
+}

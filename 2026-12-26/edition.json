@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-26",
+  "built_at": "2026-12-26T05:39:14-08:00",
+  "headline": "LeBron Spoils Lakers' Christmas; McVay's Gamble Stuns Rams",
+  "teams_activity": {
+    "lakers": 87,
+    "clippers": 36,
+    "rams": 47,
+    "chargers": 14,
+    "kings": 18,
+    "ducks": 13,
+    "usc": 20,
+    "ucla": 17
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 414.83
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 45.65
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 70.93
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 8.79,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "PHI @ LAL",
+      "title": "Bronny James Jr. Banks High Layup Over 7'6\" Tacko Fall",
+      "subtitle": "Broadcast fly-in -> 6'2\" driver POV (real time) -> 7'6\" shot-blocker POV (0.45x slow-mo)",
+      "players_pov": [
+        "Bronny James Jr. (#9, 6'2\")",
+        "Tacko Fall (#33, 7'6\")"
+      ],
+      "physics_notes": "4th-quarter left-lane drive past PHI #5 to (2.25, 0.58), high-glass release at z=2.55m over 7'6\" Tacko Fall (#33) off the backboard at (1.26, 0.12, 3.38) before dropping cleanly through (1.60, 0.0, 3.048) under g=9.81 m/s^2.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50881162/lebron-all-smiles-bronny-scores-twice-7-foot-6-tacko-fall",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 7,
+        "FAIL": 2,
+        "NEEDS-HUMAN": 7,
+        "ERROR": 0,
+        "total": 16,
+        "needs_human_categories": {
+          "missing_primary_context": 4,
+          "unverified_background": 2,
+          "debate_characterization": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/mcten/status/2136631130002780313",
+    "https://x.com/Lakers/status/2136624254229905712",
+    "https://x.com/Complex/status/2136611030830821618",
+    "https://x.com/RamsNFL/status/2136677670830358533",
+    "https://x.com/mcten/status/2136623005623279917",
+    "https://x.com/Lakers/status/2136595477965807764",
+    "https://x.com/TheBuckeyeNut/status/2136522362023743531",
+    "https://x.com/Lakers/status/2136598114048041107",
+    "https://x.com/krisrhim1/status/2136627975617757341",
+    "https://x.com/LAKings/status/2136508639863320947",
+    "https://x.com/jovanbuha/status/2136644158735749623",
+    "https://x.com/krisrhim1/status/2136573855569502398",
+    "https://x.com/DanWoikeSports/status/2136631460908142655",
+    "https://x.com/RamsNFL/status/2136656243343171594",
+    "https://x.com/joeylinn_/status/2136634619579818188",
+    "https://x.com/chargers/status/2136633478188085369",
+    "https://x.com/AlexWilsonESM/status/2136537610042409045",
+    "https://x.com/RamsNFL/status/2136659263804367339",
+    "https://x.com/krisrhim1/status/2136687935739314363",
+    "https://x.com/RamsNFL/status/2136654177267052701",
+    "https://x.com/RamsNFL/status/2136665618271408470",
+    "https://x.com/TomerAzarly/status/2136705428839072198",
+    "https://x.com/krisjohnsonlive/status/2136508623077724636",
+    "https://x.com/mcten/status/2136623942207160653",
+    "https://x.com/RamsNFL/status/2136664156392902723"
+  ]
+}

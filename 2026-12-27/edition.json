@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-27",
+  "built_at": "2026-12-27T05:39:44-08:00",
+  "headline": "Rams Stay Alive; Clippers Sink as Chargers Face Miami",
+  "teams_activity": {
+    "lakers": 29,
+    "clippers": 51,
+    "rams": 27,
+    "chargers": 17,
+    "kings": 38,
+    "ducks": 20,
+    "usc": 18,
+    "ucla": 19
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 429.2
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 41.81
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 68.67
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 8.71,
+      "sport": "basketball",
+      "team": "Clippers",
+      "matchup": "MEM @ LAC",
+      "title": "Zach Edey Catches Lob & Slams Two-Handed Alley-Oop at Intuit Dome",
+      "subtitle": "Broadcast fly-in -> 7'4\" finisher POV (real time) -> 7'1\" defender POV (0.45x slow-mo)",
+      "players_pov": [
+        "Zach Edey (#14, 7'4\")",
+        "Brook Lopez (#11, 7'1\")"
+      ],
+      "physics_notes": "2nd-quarter lob from right slot (6.40, -2.50, 2.35) arcing under g=9.81 m/s^2 to (1.85, 0.12, 3.22) where 7'4\" Zach Edey (#14) leaps 0.56m to flush through (1.60, 0.0, 3.048) past Brook Lopez (#11).",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50888975/zach-edey-connects-alley-oop-dunk",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 7,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 9,
+        "ERROR": 0,
+        "total": 16,
+        "needs_human_categories": {
+          "unverified_background": 5,
+          "missing_primary_context": 4
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/AnaheimDucks/status/2136856563440549897",
+    "https://x.com/RapSheet/status/2136910872404496427",
+    "https://x.com/chargers/status/2136899857168449815",
+    "https://x.com/LAKings/status/2137064441820922073",
+    "https://x.com/AnaheimDucks/status/2136856815090446428",
+    "https://x.com/LAKings/status/2137065253385224450",
+    "https://x.com/LAKings/status/2137065823189827921",
+    "https://x.com/UCLAFootball/status/2136987769431871987",
+    "https://x.com/LAKings/status/2137061535927398619",
+    "https://x.com/uscfb/status/2136970788087705746",
+    "https://x.com/ZachCav/status/2136905053604876578",
+    "https://x.com/UCLAFootball/status/2136935771735306703",
+    "https://x.com/ZachCav/status/2136911990127988883",
+    "https://x.com/LAKings/status/2137061083764715530",
+    "https://x.com/Mahster/status/2136900628786127025",
+    "https://x.com/BetsandPicksMMA/status/2136879015663161413",
+    "https://x.com/cblezsports/status/2136942301197037906",
+    "https://x.com/RamsNFL/status/2136854552028840379",
+    "https://x.com/krisrhim1/status/2136998290424262692",
+    "https://x.com/LAKings/status/2137067563876250103",
+    "https://x.com/LAKings/status/2137091985500692578",
+    "https://x.com/DooleyLAK/status/2137060516657041566",
+    "https://x.com/trendyhoopstars/status/2137045986870763616",
+    "https://x.com/LAClippers/status/2137066619184824416",
+    "https://x.com/JourdanRodrigue/status/2136919932017520868"
+  ]
+}

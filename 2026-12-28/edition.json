@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-28",
+  "built_at": "2026-12-28T05:40:11-08:00",
+  "headline": "Reaves Drops 40 in Flu Game; Chargers Spoil Tank Bowl",
+  "teams_activity": {
+    "lakers": 64,
+    "clippers": 49,
+    "rams": 26,
+    "chargers": 32,
+    "kings": 25,
+    "ducks": 47,
+    "usc": 21,
+    "ucla": 24
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 422.17
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 47.27
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 68.08
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 9.63,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "MEM @ LAL",
+      "title": "Quentin Grimes Finishes Fast-Break Slam From Austin Reaves",
+      "subtitle": "Broadcast fly-in → Grimes #5 finisher POV (real time) → Reaves #15 passer POV (0.45x slow-mo)",
+      "players_pov": [
+        "Quentin Grimes (#5, 6'5\")",
+        "Austin Reaves (#15, 6'5\")"
+      ],
+      "physics_notes": "Half-court transition off Memphis turnover at 10:31 Q2; Thybulle skip pass to Reaves in right wing, lead pass into lane, Grimes 0.88m vertical leap to 10'0\" rim with Newtonian g=9.81 m/s^2 drop through net.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50897338/quentin-grimes-gets-beautiful-slam-dunk",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 9,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 9,
+        "ERROR": 0,
+        "total": 18,
+        "needs_human_categories": {
+          "missing_primary_context": 6,
+          "framing_or_emphasis": 1,
+          "debate_characterization": 1,
+          "unverified_background": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2137405430003572920",
+    "https://x.com/Lakers/status/2137406228485800360",
+    "https://x.com/Lakers/status/2137405067783459214",
+    "https://x.com/Lakers/status/2137394927583756766",
+    "https://x.com/Lakers/status/2137407192173248516",
+    "https://x.com/YanPeronn/status/2137414130273259961",
+    "https://x.com/Lakers/status/2137395452735852593",
+    "https://x.com/Lakers/status/2137395816331682303",
+    "https://x.com/Lakers/status/2137420569050223028",
+    "https://x.com/Lakers/status/2137400724342616271",
+    "https://x.com/Lakers/status/2137393675068121576",
+    "https://x.com/DanWoikeSports/status/2137414977531400667",
+    "https://x.com/Lakers/status/2137416367607513095",
+    "https://x.com/jovanbuha/status/2137387937453253020",
+    "https://x.com/AnaheimDucks/status/2137399961918787691",
+    "https://x.com/AnaheimDucks/status/2137401906771411452",
+    "https://x.com/Lakers/status/2137394648092233825",
+    "https://x.com/LAClippers/status/2137392862384013442",
+    "https://x.com/DanWoikeSports/status/2137405623163900384",
+    "https://x.com/TheSteinLine/status/2137293766478205410",
+    "https://x.com/joeylinn_/status/2137421475967893593",
+    "https://x.com/jovanbuha/status/2137394003901591669",
+    "https://x.com/krisrhim1/status/2137430786437718419",
+    "https://x.com/TomerAzarly/status/2137414586995548269",
+    "https://x.com/LAClippers/status/2137406780674289853"
+  ]
+}

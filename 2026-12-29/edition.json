@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-29",
+  "built_at": "2026-12-29T05:39:43-08:00",
+  "headline": "Luka Questionable vs. Rockets; Wafle Skips USC Bowl",
+  "teams_activity": {
+    "lakers": 42,
+    "clippers": 48,
+    "rams": 31,
+    "chargers": 21,
+    "kings": 31,
+    "ducks": 27,
+    "usc": 32,
+    "ucla": 22
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 432.1
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 39.91
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 65.52
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 9.83,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "MEM @ LAL",
+      "title": "Austin Reaves Drains 26-Foot Transition Three Over Contest",
+      "subtitle": "Broadcast fly-in → Reaves #15 shooter POV (real time) → Defender closeout POV (0.45x slow-mo)",
+      "players_pov": [
+        "Austin Reaves (#15, 6'5\")",
+        "Memphis Defender (#3, 6'6\")"
+      ],
+      "physics_notes": "Q3 5:28 transition three off Matisse Thybulle skip pass from right wing to left slot; Reaves rises 0.48m at 25.9 ft (8.65m, 3.55m), releases at 2.62m over closeout, Newtonian g=9.81 m/s^2 arc into 10'0\" rim.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50897663/austin-reaves-shows-range-3-point-shot",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 9,
+        "FAIL": 1,
+        "NEEDS-HUMAN": 6,
+        "ERROR": 0,
+        "total": 16,
+        "needs_human_categories": {
+          "unverified_background": 2,
+          "missing_primary_context": 2,
+          "debate_characterization": 1,
+          "framing_or_emphasis": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2137620849238679974",
+    "https://x.com/chargers/status/2137626005783392374",
+    "https://x.com/Lakers/status/2137584358999593466",
+    "https://x.com/Lakers/status/2137730330282918173",
+    "https://x.com/Lakers/status/2137639975667601783",
+    "https://x.com/Lakers/status/2137564479106023722",
+    "https://x.com/AnaheimDucks/status/2137610737896063367",
+    "https://x.com/Lakers/status/2137609537611837890",
+    "https://x.com/AnaheimDucks/status/2137644684411646041",
+    "https://x.com/TomerAzarly/status/2137690381403963723",
+    "https://x.com/chargers/status/2137710710629314866",
+    "https://x.com/LAKings/status/2137779884646866946",
+    "https://x.com/LAKings/status/2137786412569141596",
+    "https://x.com/LAKings/status/2137779135032533358",
+    "https://x.com/AnaheimDucks/status/2137699799172542866",
+    "https://x.com/jovanbuha/status/2137715468568048095",
+    "https://x.com/LAKings/status/2137775480258601402",
+    "https://x.com/LAClippers/status/2137712238756831506",
+    "https://x.com/DanWoikeSports/status/2137576842341302567",
+    "https://x.com/LAKings/status/2137771125770014771",
+    "https://x.com/LAKings/status/2137783074909782037",
+    "https://x.com/TomerAzarly/status/2137693018883014978",
+    "https://x.com/UCLAFootball/status/2137643032480547178",
+    "https://x.com/UCLAFootball/status/2137702202441642416",
+    "https://x.com/LakersReporter/status/2137720062333346034"
+  ]
+}

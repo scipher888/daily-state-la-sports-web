@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2026-12-31",
+  "built_at": "2026-12-31T05:37:06-08:00",
+  "headline": "Panarin's 1,000th Sparks Kings Rally; Rams Face QB Shock",
+  "teams_activity": {
+    "lakers": 35,
+    "clippers": 38,
+    "rams": 35,
+    "chargers": 40,
+    "kings": 39,
+    "ducks": 21,
+    "usc": 40,
+    "ucla": 39
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 462.16
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 37.65
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 63.91
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 10.42,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "HOU @ LAL",
+      "title": "Luka Doncic Step-Back 3 Over Reed Sheppard vs. Rockets",
+      "subtitle": "Broadcast fly-in → 6'7\" shooter POV (real time) → 6'2\" defender POV (0.45x slow-mo)",
+      "players_pov": [
+        "Luka Doncic (#77, 6'7\")",
+        "Reed Sheppard (#15, 6'2\")"
+      ],
+      "physics_notes": "Crypto.com Arena 1Q 0:33 (HOU 22, LAL 31), left-wing step-back 3 (~25 ft) over closing contest, high-arc release at 2.85 m under g=9.81 m/s² to 3.048 m rim.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50916757/luka-doncic-nails-3-pointer-vs-houston-rockets",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 9,
+        "FAIL": 1,
+        "NEEDS-HUMAN": 6,
+        "ERROR": 0,
+        "total": 16,
+        "needs_human_categories": {
+          "missing_primary_context": 2,
+          "unverified_background": 2,
+          "debate_characterization": 1,
+          "framing_or_emphasis": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2138300327162007814",
+    "https://x.com/krisrhim1/status/2138513524842524854",
+    "https://x.com/Lakers/status/2138426659250253848",
+    "https://x.com/Lakers/status/2138373925252039096",
+    "https://x.com/AnaheimDucks/status/2138334017414152590",
+    "https://x.com/Lakers/status/2138335682292748424",
+    "https://x.com/chargers/status/2138421473517916539",
+    "https://x.com/YanPeronn/status/2138477034913329417",
+    "https://x.com/Lakers/status/2138289032828236055",
+    "https://x.com/RamsNFL/status/2138470211250475311",
+    "https://x.com/chargers/status/2138319202276491558",
+    "https://x.com/LAKings/status/2138511445268856974",
+    "https://x.com/RamsNFL/status/2138471455293673957",
+    "https://x.com/LAClippers/status/2138431504036540922",
+    "https://x.com/LAKings/status/2138494221074243788",
+    "https://x.com/RamsNFL/status/2138472712725213620",
+    "https://x.com/krisrhim1/status/2138522319945662722",
+    "https://x.com/LAKings/status/2138493940253028398",
+    "https://x.com/chargers/status/2138433907620237697",
+    "https://x.com/LAKings/status/2138510807147405561",
+    "https://x.com/RamsNFL/status/2138473970827714997",
+    "https://x.com/LAKings/status/2138509989920596076",
+    "https://x.com/krisrhim1/status/2138503803171488224",
+    "https://x.com/LAKings/status/2138512615005704457",
+    "https://x.com/DanWoikeSports/status/2138333052728476084"
+  ]
+}

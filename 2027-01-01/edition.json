@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2027-01-01",
+  "built_at": "2027-01-01T05:38:02-08:00",
+  "headline": "Lakers Seal $12.5B Sale; UCLA Blanks SMU as USC Stalls",
+  "teams_activity": {
+    "lakers": 73,
+    "clippers": 38,
+    "rams": 32,
+    "chargers": 27,
+    "kings": 26,
+    "ducks": 44,
+    "usc": 36,
+    "ucla": 47
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 393.7
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 41.17
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 62.63
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 9.58,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "LAL @ NO",
+      "title": "Quentin Grimes 23-Foot Corner 3 Off Luka Doncic Skip Pass",
+      "subtitle": "Broadcast fly-in -> 6'7\" passer POV (real time) -> 6'5\" corner shooter POV (0.45x slow-mo)",
+      "players_pov": [
+        "Luka Doncic (#77, 6'7\")",
+        "Quentin Grimes (#5, 6'5\")"
+      ],
+      "physics_notes": "Smoothie King Center Q4 8:59 (LAL 94->97, NO 81), ESPN coord=[2,5], cross-court skip pass (~8.8 m) from Luka paint drive to far corner 23-ft catch-and-shoot release at 2.74 m under g=9.81 m/s² to 3.048 m rim.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50934929/quentin-grimes-shows-range-3-point-shot",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 9,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 6,
+        "ERROR": 0,
+        "total": 15,
+        "needs_human_categories": {
+          "debate_characterization": 3,
+          "unverified_background": 2,
+          "missing_primary_context": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2138840893738332250",
+    "https://x.com/Lakers/status/2138908083921530998",
+    "https://x.com/Lakers/status/2138743246050500907",
+    "https://x.com/Lakers/status/2138840444205453654",
+    "https://x.com/Lakers/status/2138855739989135761",
+    "https://x.com/Lakers/status/2138844733229470038",
+    "https://x.com/chargers/status/2138757842211332519",
+    "https://x.com/UCLAFootball/status/2138765670712279156",
+    "https://x.com/Lakers/status/2138820502571676049",
+    "https://x.com/Lakers/status/2138821478640726207",
+    "https://x.com/UCLAFootball/status/2138764576917434649",
+    "https://x.com/Lakers/status/2138848464574558478",
+    "https://x.com/Lakers/status/2138797845599912240",
+    "https://x.com/Lakers/status/2138783898482209069",
+    "https://x.com/Lakers/status/2138808321759162419",
+    "https://x.com/Lakers/status/2138816270044921978",
+    "https://x.com/Lakers/status/2138859008354304074",
+    "https://x.com/thucnhi21/status/2138846012777304276",
+    "https://x.com/RamsNFL/status/2138908100555911663",
+    "https://x.com/jovanbuha/status/2138743041930461220",
+    "https://x.com/RamsNFL/status/2138711801575670180",
+    "https://x.com/Lakers/status/2138734437924065693",
+    "https://x.com/UCLAFootball/status/2138764308335194539",
+    "https://x.com/mcten/status/2138773068508004422",
+    "https://x.com/LAKings/status/2138715759874584673"
+  ]
+}

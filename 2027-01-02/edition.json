@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "project": "Daily State of LA Sports",
+  "channel_slug": "daily-state-la-sports",
+  "publishing_mode": "private",
+  "editorial_mode": "hot_debates",
+  "isolated_from": [
+    "@signalnoisepub",
+    "@signalnoise_op1",
+    "signal-noise-web",
+    "daily-state-slim",
+    "daily-state-of-ai"
+  ],
+  "date": "2027-01-02",
+  "built_at": "2027-01-02T05:37:07-08:00",
+  "headline": "Wagler Shines in Rout; Garrett Out, Patterson Exits USC",
+  "teams_activity": {
+    "lakers": 32,
+    "clippers": 50,
+    "rams": 30,
+    "chargers": 19,
+    "kings": 12,
+    "ducks": 48,
+    "usc": 27,
+    "ucla": 22
+  },
+  "artifacts": {
+    "briefing_md": "briefing.md",
+    "script_txt": "script.txt",
+    "weights_take_txt": "weights_take.txt",
+    "takeaways_md": "takeaways.md",
+    "audio_mp3": {
+      "file": "episode.mp3",
+      "voice": "eve+atlas",
+      "dual_voice": true,
+      "duration_seconds": 405.22
+    },
+    "short_video": {
+      "file": "short/short.mp4",
+      "contact_sheet": "short/contact-sheet.png",
+      "duration_seconds": 39.57
+    },
+    "audit_short": {
+      "file": "audit_short/short.mp4",
+      "contact_sheet": "audit_short/contact-sheet.png",
+      "duration_seconds": 69.65
+    },
+    "pov_3d": {
+      "file": "pov_3d/pov_3d.mp4",
+      "contact_sheet": "pov_3d/contact-sheet.png",
+      "duration_seconds": 9.58,
+      "sport": "basketball",
+      "team": "Lakers",
+      "matchup": "LAL @ NO",
+      "title": "Quentin Grimes 23-Foot Corner 3 Off Luka Doncic Skip Pass",
+      "subtitle": "Broadcast fly-in -> 6'7\" passer POV (real time) -> 6'5\" corner shooter POV (0.45x slow-mo)",
+      "players_pov": [
+        "Luka Doncic (#77, 6'7\")",
+        "Quentin Grimes (#5, 6'5\")"
+      ],
+      "physics_notes": "Smoothie King Center Q4 8:59 (LAL 94->97, NO 81), ESPN coord=[2,5], cross-court skip pass (~8.8 m) from Luka paint drive to far corner 23-ft catch-and-shoot release at 2.74 m under g=9.81 m/s² to 3.048 m rim.",
+      "reference_clip_url": "https://www.espn.com/video/clip/_/id/50934929/quentin-grimes-shows-range-3-point-shot",
+      "reference_source_label": "ESPN HD Highlight (NBA)"
+    },
+    "audit": {
+      "json": "audit/audit.json",
+      "md": "audit/audit.md",
+      "html": "audit/audit.html",
+      "summary": {
+        "PASS": 9,
+        "FAIL": 0,
+        "NEEDS-HUMAN": 7,
+        "ERROR": 0,
+        "total": 16,
+        "needs_human_categories": {
+          "missing_primary_context": 3,
+          "unverified_background": 2,
+          "debate_characterization": 1,
+          "framing_or_emphasis": 1
+        }
+      }
+    },
+    "hero_leap": null,
+    "pov_shorts": [],
+    "editorial_cartoon": {
+      "status": "awaiting_human_pick",
+      "file": null
+    }
+  },
+  "sources_sample": [
+    "https://x.com/Lakers/status/2139172581026734338",
+    "https://x.com/chargers/status/2139119726387421677",
+    "https://x.com/AnaheimDucks/status/2139146449854279729",
+    "https://x.com/Lakers/status/2139082228751630796",
+    "https://x.com/DooleyLAK/status/2139101280882905448",
+    "https://x.com/RamsNFL/status/2139043991127515476",
+    "https://x.com/uscfb/status/2139206266052546690",
+    "https://x.com/chargers/status/2139164783605882916",
+    "https://x.com/joeylinn_/status/2139195720171479369",
+    "https://x.com/Lakers/status/2139030136230129672",
+    "https://x.com/AnaheimDucks/status/2139153216143298835",
+    "https://x.com/AnaheimDucks/status/2139154706278777147",
+    "https://x.com/AnaheimDucks/status/2139164162123309256",
+    "https://x.com/RamsNFL/status/2139089285122810048",
+    "https://x.com/chargers/status/2139136587208495325",
+    "https://x.com/LAClippers/status/2139174190372810758",
+    "https://x.com/UCLAFootball/status/2139156145441026440",
+    "https://x.com/AnaheimDucks/status/2139152204678541561",
+    "https://x.com/jovanbuha/status/2139105341929566712",
+    "https://x.com/AnaheimDucks/status/2139179882102013990",
+    "https://x.com/LAClippers/status/2139195971078938762",
+    "https://x.com/joeylinn_/status/2139186380207214630",
+    "https://x.com/RamsNFL/status/2139119484220629016",
+    "https://x.com/LAKings/status/2139112398963474440",
+    "https://x.com/AnaheimDucks/status/2139159239679771038"
+  ]
+}
